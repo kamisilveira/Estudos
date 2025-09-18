@@ -1,0 +1,167 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'droid' ;
+    src: url(fontes/idroid.otf) format(opentype);
+    ont-weight: normal;
+  font-style: normal;
+}
+
+:root {
+    --cor0:#faebd7 ;
+    --cor1:#244f29 ;
+    --cor2: #1b3b1f ;
+    --cor3: #122915 ; 
+    --cor4: #0a160b;
+    --cor5:#3fa012;
+    --cor6:#244f29;
+
+}
+
+body {
+    background-color: #faebd7;
+}
+header {
+    background-image: linear-gradient(to bottom,#244f29, rgb(27, 59, 31),rgb(18, 41, 21),rgb(10, 22, 11), black);
+    color: white;
+    text-align: center;
+    padding: 30px 20px 2px;
+    box-shadow:0px 3px 7px 1px rgba(0, 0, 0, 0.384);
+}
+header>h1 { color: rgb(255, 255, 255);
+    font-size: 45px;
+
+}
+
+header>p {
+     padding: 2px 2px  8px ;
+     margin-bottom: 50px;
+     font-size: 19px;
+}
+header>nav {
+    text-align: left;
+    padding: 4px 4px 10px;
+}
+nav>a { 
+    color: var(--cor5);
+    text-decoration: none;
+    padding: 10px;
+    transition-duration: 1s;
+    border-radius: 2px;
+}
+nav>a:hover {
+    color: rgb(5, 5, 5) ;
+    background-color: rgb(63, 160, 18) ;
+
+
+}
+
+main {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    margin: auto;
+    
+
+    min-width: 320px;
+    max-width: 800px;
+    box-shadow: 0px 0px 10px rgb(107, 106, 106);
+    border-bottom-left-radius:10px ;
+    border-bottom-right-radius:10px ;
+
+
+}
+
+main img {
+    width: 100%;
+}
+
+main img.pequena { max-width:  50px;
+    display: block;
+    margin: auto;
+
+}
+
+main strong {
+    color: #1b3b1f;
+}
+
+h1 { font-family: 'droid';
+    padding: 20px;
+    color: rgb(36, 79, 41) ;
+    margin: 0%;
+}
+
+p { 
+    padding-left: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1em;
+}
+
+#foto1 {
+    display: block;
+}
+
+h2 {
+    font-family: 'droid';
+    color: rgb(36, 79, 41);
+    background-image: linear-gradient(to right, rgb(63, 160, 18, 0.897), rgb(189, 221, 174), rgba(190, 211, 181, 0.87), rgb(235, 240, 233), rgba(255, 255, 255, 0.788));
+    padding-left: 10px;
+    margin-left: 20px ;
+}
+
+a { text-decoration: none;
+color: rgb(255, 255, 255);}
+a:hover {text-decoration: underline;}
+
+mark { background-color: rgb(63, 160, 18, 0.897); 
+    color: rgb(65, 87, 79);}
+
+picture { margin: auto;
+}
+
+div { background-color: rgb(36, 79, 41);
+    border-radius: 20px;
+    margin: 20px;
+
+}
+
+abbr {
+    text-decoration: none;
+}
+
+footer {
+    background-color: #0a160b;
+    text-align: center;
+    color: aliceblue;
+    font-size: 0.8em;
+}
+
+ul { 
+    list-style-type: '✔️' ;
+    list-style-position: inside;
+    columns:2;
+
+}
+
+div > h2 { color: aliceblue;
+    padding: 0px;
+    margin: -10px -10px 0px -10px;
+    border-radius: 10px 10px 0px 0px ;
+
+}
+
+div.video{
+    background-color: #c8f0cd;
+    margin: 0px -20px 30px -20px ;
+    padding: 20px;
+    border-radius: 0%;
+
+    position: relative;
+}
+
+div.video>inframe {
+    position:absolute;
+    top: 5%;
+    left: 10%;
+    width: 100%;
+    height: 100%;
+}

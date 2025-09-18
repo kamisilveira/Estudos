@@ -1,0 +1,13 @@
+@charset "UTF-8";
+body {
+    background-color: azure;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+    text-align: center;
+}
+h1 {
+    color: rgb(127, 160, 52);
+}
+p {
+    text-align: left;
+}

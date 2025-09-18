@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+*   {  
+     font-family:Georgia, 'Times New Roman', Times, serif;
+    } /*configurações globais*/
+
+
+body { background-image: linear-gradient(to right, #DAFDBA,#9AEBA3 , #45C4B0, #13678a , #012030);} 
+
+main { background-color: rgba(255, 255, 255, 0.479); width: 800px ; padding: 10px; margin: auto; border-radius: 9px; box-shadow: 5px 5px 4px #052f41 ; } 
+
+h1 { color: #012030c4;}
+h2 { color: #13668ad5;}
+p {font-family: monospace; color: hsl(170, 86%, 11%);}

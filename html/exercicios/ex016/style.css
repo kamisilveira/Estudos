@@ -1,0 +1,22 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Condiment&display=swap');
+body { font-family: 'Courier New', Courier, monospace; 
+    /* Medidas absolutas 
+       cm, mm, in, px, pt, pc
+       Medidas Relativas
+       em (altuma relativo ao M maiusculo da fonte), ex ( altura do x), rem, VW ,vh , % 
+
+       recomenda - px e em 
+       16px = 1 em
+    */
+    font-size: 1em ; 
+    /*peso da fonte = weight / lighter normal bold bolder*/
+    font-weight: ;
+    
+      }
+
+h1,h2 {font-family: 'Times New Roman', Times, serif; }
+h2 {font-style: italic ; font-family: "Condiment", cursive;}
+p { /*shorthand font / font-style -> font- weight -> font-size-> font-family*/
+    
+    font: italic normal 1em 'Arial', sans-serif }

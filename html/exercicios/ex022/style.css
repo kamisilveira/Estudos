@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(114, 114, 114);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0%;
+}
+
+header { 
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    margin: 10px;
+}
+
+nav {
+    background-color:bisque;
+    box-shadow: 5px 3px 7px 1px rgba(0, 0, 0, 0.404);
+    border-radius: 2px;
+}
+
+nav>a { text-decoration: none; 
+    color:black;
+    font-weight: bolder;
+    margin: 40px;
+}
+
+nav > a:hover { text-decoration:underline;
+color: blue;}
+
+main {
+    background-color: #e9e8e6;
+    padding: 10px;
+    margin: 10px;
+}
+
+article { background-color:rgb(97, 94, 94) ;}
+article > aside {background-color:bisque;}
+
+h1 {
+    text-align: center;
+}
+
+footer {
+    background-color: black;
+    padding: 1px;
+}
+
+footer > p { color: aliceblue;
+text-align: center;
+margin: 0px;
+}

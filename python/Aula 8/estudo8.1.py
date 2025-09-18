@@ -1,0 +1,5 @@
+#leia um número real e mostre a porção inteira
+from math import trunc
+num=float(input('Digite um número:'))
+i=trunc(num)
+print('O número {} tem a parte inteira {}'.format(num,i))
